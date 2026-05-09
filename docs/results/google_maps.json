@@ -1,0 +1,57 @@
+{
+    "html_attributions": [], 
+    "next_page_token": "Ab43m-vBY1jfndvDWx7qlXOlnHn_maI_FBIix2Of05jAloNkhdn-gv-e_mA4mpkY-K635pyav0qSkEJZ5IZv1s2WRzZN68zuYaRXRMum6mi3phzEt_v5zjSDdAUiCzfDDHdxxd4sbc1F-LIr9_oXRVEAPLXiWipa025bO1PaCZr0Qm08LRoDvweF2vQbGy0fNMhUoIzi2ZHB3NLgJ9JB1Qgn7DTrHxErtDeRl3XMKYYOByjb6r70p_LNYac2i4okxvskxVHbY6SkpiV8NJpE2nq1604d4CymtvCZsp_N77DprdkA-AKHmQDN1QHoCkFYUtMSrlOuLJ9qcyb54iDz2umtacP8msxReu57-NTaNxMwflcMgt-z5j6clUnqeDgqqIZltBfBqPSFiHEtoURoXAC9AYcmOx6ugGOTx7PIpy8cKIqbge0lJ59yIbHdogl2D8T4DlbASWjFscqJYJ3LMk9XtB-Llrch9794aUvWFqGXelujiDiU0fWLHTBS81puv8etG__XrV2k55hJMvJ5tsn-kizLiOlFUCNfTZZOjZyu3vGQPL_P2sCvuqw1slEKCceb-frw_tz4XwN3W1htfats47RBtkxbnfL43n9GqoyF3MauUpRa6Ka-hzKfzNQfxocPhpNDsw0t-70ub_31ERg8zXYTCP1xAQtMZ1hL8bLijxRIGDFC1CNZPaO37AwaysPLI7CPmr-4cSKA7XTxxKQNCfqbKGuK4cByeRkTWsPi0SkQ9r3sz0byS0GOzY3RZKHZ9xm1xT0vCLVWNI-7TNLDy9D1IMVVXTSurMT1r0L0r5vc_pn2qL0bVgT1qhI_-Dj8QA7y-RqkbD6E", 
+    "results": [
+        {
+            "business_status": "OPERATIONAL",
+            "formatted_address": "Tunjungan Plaza, Jl. Basuki Rahmat No.8 - 12 5, Kedungdoro, Kec. Tegalsari, Surabaya, Jawa Timur 60261, Indonesia", 
+            "geometry": {
+                "location": {
+                    "lat": -7.2628324, 
+                    "lng": 112.7392371
+                }, 
+                "viewport": {
+                    "northeast": {
+                        "lat": -7.261487719708498, 
+                        "lng": 112.7406677302915
+                    }, 
+                    "southwest": {
+                        "lat": -7.264185680291502, 
+                        "lng": 112.7379697697085
+                    }
+                }
+            }, 
+            "icon": "https://maps.gstatic.com/mapfiles/place_api/icons/v1/png_71/restaurant-71.png", 
+            "icon_background_color": "#FF9E67", 
+            "icon_mask_base_uri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/restaurant_pinlet", 
+            "name": "Yamagoya Ramen - Tunjungan Plaza 4", 
+            "opening_hours": {"open_now": "True"},
+            "photos": [
+                {
+                    "height": 3200, 
+                    "html_attributions": [
+                        "<a href='https://maps.google.com/maps/contrib/117039082935754279302'>Yamagoya Ramen - Tunjungan Plaza 4</a>"
+                    ], 
+                    "photo_reference": "Ab43m-uzj6YMSfFtKHyEuO-QVpftuzWok0rQ6X8a8ObSMvWYfkX8vXKvQTHDQ6luffqtKld0-_2rbBptJLNGvX2olqvpioUVvE1RFhse3hUJJ3vyllZKBhnJs9GqIm2OpySUKlxTysocFlcxWZ0WHFMKErJ2t6-zNkQb1wq-WbO-WtBhrGWXtCLVh7Z1Fp09izbAqyukFKurkaFX9s1NvL_ogNbpycWsXasa5fptnLWaU_EluER3qzB5IMFd-7NVQfPe5bWbFQxpS_6WmsEvvVJMQrg6RHS-x6bb-v-4y1-G27wh5w", 
+                    "width": 4800
+                }
+            ], 
+            "place_id": "ChIJW_J66WD51y0R8WmujrJd6_Q", 
+            "plus_code": {
+                "compound_code": "PPPQ+VM Kedungdoro, Surabaya, East Java, Indonesia", 
+                "global_code": "6P4JPPPQ+VM"
+            }, 
+            "price_level": 2, 
+            "rating": 4.8, 
+            "reference": "ChIJW_J66WD51y0R8WmujrJd6_Q", 
+            "types": [
+                "establishment", 
+                "food", 
+                "point_of_interest", 
+                "restaurant"
+            ], 
+            "user_ratings_total": 3229
+        }
+    ],
+    "status": "OK"
+}
